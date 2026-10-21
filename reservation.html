@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reservation | Spice Garden</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<!-- Page transition detection (must be inline & early) -->
+<script>
+(function() {
+    if (sessionStorage.getItem('sg_page_transition') === '1') {
+        document.documentElement.classList.add('pre-transition');
+        // Fallback in case script.js fails to load
+        setTimeout(function() {
+            document.documentElement.classList.remove('pre-transition');
+        }, 3000);
+    }
+})();
+</script>
+</head>
+<body>
+
+<div class="topbar">
+    <div class="container">
+        <div class="topbar-left">
+            <span>📍 24 MG Road, Connaught Place, New Delhi</span>
+            <span class="dot">•</span>
+            <span>🕒 Open Daily: 11:00 AM – 11:30 PM</span>
+        </div>
+        <div class="topbar-social"><a href="#">f</a><a href="#">◎</a><a href="#">✕</a><a href="#">▶</a></div>
+    </div>
+</div>
+
+<header class="header">
+    <div class="container header-inner">
+        <a href="index.html" class="logo">
+            <span class="logo-mark">SG</span>
+            <span class="logo-text"><strong>Spice Garden</strong><small>Fine Dining</small></span>
+        </a>
+        <nav class="nav" id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="menu.html">Menu</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="reservation.html" class="active">Reservation</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+            <a href="tel:+919876543210" class="header-phone">
+                <span class="icon-circle">☎</span>
+                <span><small>Call Us Now</small>+91 98765 43210</span>
+            </a>
+            <a href="reservation.html" class="btn btn-gold">Book a Table</a>
+            <button class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></button>
+        </div>
+    </div>
+</header>
+
+<section class="page-banner">
+    <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a><span>/</span>Reservation</div>
+        <h1>Reserve Your <em>Table</em></h1>
+        <p>Book a memorable evening with us — we'll have the perfect table ready.</p>
+    </div>
+</section>
+
+<!-- INFO STRIP -->
+<section class="info-strip">
+    <div class="container">
+        <div class="info-strip-grid">
+            <div class="info-strip-card">
+                <div class="info-strip-icon">🕒</div>
+                <h4>Opening Hours</h4>
+                <p>Mon – Sun<br>11:00 AM – 11:30 PM<br>Kitchen closes at 11:00 PM</p>
+            </div>
+            <div class="info-strip-card">
+                <div class="info-strip-icon">📞</div>
+                <h4>Call Us</h4>
+                <p>+91 98765 43210<br>+91 11 4567 8900<br>Available 10 AM – 10 PM</p>
+            </div>
+            <div class="info-strip-card">
+                <div class="info-strip-icon">🎉</div>
+                <h4>Private Events</h4>
+                <p>Birthdays, anniversaries, corporate dinners — we host them all with custom menus.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- RESERVATION FORM -->
+<section class="section reservation">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow">Book a Table</span>
+            <h2>Let's Reserve Your Spot</h2>
+            <p>Fill in the details below and we'll confirm your booking within 15 minutes.</p>
+        </div>
+
+        <div class="reservation-wrap">
+            <div class="reservation-image">
+                <div>
+                    <h3>Reserved For You</h3>
+                    <p>Private dining rooms, rooftop seating and curated chef's table experiences available on request.</p>
+                </div>
+            </div>
+
+            <div class="reservation-form">
+                <h3>Make a Reservation</h3>
+                <p>Please provide accurate details so we can prepare for your arrival.</p>
+
+                <form onsubmit="event.preventDefault(); alert('Thank you! Your reservation request has been received.');">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" placeholder="Your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" placeholder="+91 00000 00000" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="you@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">Guests</label>
+                            <select id="guests">
+                                <option>1 Person</option>
+                                <option selected>2 People</option>
+                                <option>3 People</option>
+                                <option>4 People</option>
+                                <option>5 People</option>
+                                <option>6+ People</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">Date</label>
+                            <input type="date" id="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="time">Time</label>
+                            <input type="time" id="time" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group" style="margin-bottom:18px;">
+                        <label for="notes">Special Requests</label>
+                        <textarea id="notes" placeholder="Window seat, birthday cake, dietary preferences..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-gold">Confirm Reservation</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section testimonials">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow">Guest Feedback</span>
+            <h2>Loved By Our Guests</h2>
+            <p>Read what some of our regular guests say about their experience.</p>
+        </div>
+
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-stars">★★★★★</div>
+                <p>"The reservation process was smooth and the table was ready when we arrived. Lovely evening!"</p>
+                <div class="testimonial-user">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="Kavya">
+                    <div><strong>Kavya Menon</strong><span>Anniversary Dinner</span></div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-stars">★★★★★</div>
+                <p>"Booked a private room for 20 guests — the staff handled everything flawlessly."</p>
+                <div class="testimonial-user">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="Sameer">
+                    <div><strong>Sameer Joshi</strong><span>Corporate Dinner</span></div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-stars">★★★★★</div>
+                <p>"Reserved for a family reunion. The rooftop table was stunning, the food was superb."</p>
+                <div class="testimonial-user">
+                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=80" alt="Neha">
+                    <div><strong>Neha Gupta</strong><span>Family Reunion</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="newsletter">
+    <div class="container">
+        <div><h3>Get Exclusive Offers</h3><p>Subscribe to receive seasonal menus and event invites.</p></div>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+            <input type="email" placeholder="Enter your email address" required>
+            <button type="submit" class="btn btn-gold">Subscribe</button>
+        </form>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo"><span class="logo-mark">SG</span><span class="logo-text"><strong>Spice Garden</strong><small>Fine Dining</small></span></div>
+                <p>Serving authentic flavours with a modern twist since 2006.</p>
+                <div class="footer-social"><a href="#">f</a><a href="#">◎</a><a href="#">✕</a><a href="#">▶</a></div>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="menu.html">Our Menu</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="reservation.html">Reservation</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Services</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Dine In</a></li><li><a href="#">Home Delivery</a></li>
+                    <li><a href="#">Private Events</a></li><li><a href="#">Catering</a></li>
+                    <li><a href="#">Gift Cards</a></li><li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Get In Touch</h4>
+                <ul class="footer-contact">
+                    <li><span class="fi">📍</span><span><strong>Spice Garden</strong><br>24 MG Road, Connaught Place,<br>New Delhi – 110001</span></li>
+                    <li><span class="fi">☎</span><span><strong>+91 98765 43210</strong><br>+91 11 4567 8900</span></li>
+                    <li><span class="fi">✉</span><span>hello@spicegarden.com</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Spice Garden. All Rights Reserved.</p>
+            <div class="pay"><span>We Accept:</span><span>VISA</span><span>•</span><span>MASTERCARD</span><span>•</span><span>UPI</span></div>
+        </div>
+    </div>
+</footer>
+
+<a href="#top" class="back-top">↑</a>
+<script src="script.js"></script>
+</body>
+</html>

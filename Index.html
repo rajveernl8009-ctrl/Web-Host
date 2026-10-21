@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spice Garden | Home</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<!-- Page transition detection (must be inline & early) -->
+<script>
+(function() {
+    if (sessionStorage.getItem('sg_page_transition') === '1') {
+        document.documentElement.classList.add('pre-transition');
+        // Fallback in case script.js fails to load
+        setTimeout(function() {
+            document.documentElement.classList.remove('pre-transition');
+        }, 3000);
+    }
+})();
+</script>
+</head>
+<body>
+
+<!-- ========== TOP BAR ========== -->
+<div class="topbar">
+    <div class="container">
+        <div class="topbar-left">
+            <span>📍 24 MG Road, Connaught Place, New Delhi</span>
+            <span class="dot">•</span>
+            <span>🕒 Open Daily: 11:00 AM – 11:30 PM</span>
+        </div>
+        <div class="topbar-social">
+            <a href="#">f</a><a href="#">◎</a><a href="#">✕</a><a href="#">▶</a>
+        </div>
+    </div>
+</div>
+
+<!-- ========== HEADER ========== -->
+<header class="header">
+    <div class="container header-inner">
+        <a href="index.html" class="logo">
+            <span class="logo-mark">SG</span>
+            <span class="logo-text">
+                <strong>Spice Garden</strong>
+                <small>Fine Dining</small>
+            </span>
+        </a>
+
+        <nav class="nav" id="mainNav">
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="menu.html">Menu</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="reservation.html">Reservation</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+            <a href="tel:+919876543210" class="header-phone">
+                <span class="icon-circle">☎</span>
+                <span><small>Call Us Now</small>+91 98765 43210</span>
+            </a>
+            <a href="reservation.html" class="btn btn-gold">Book a Table</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<!-- ========== HERO ========== -->
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <span class="hero-badge">★ Award Winning Restaurant 2024</span>
+            <h1>Where Every Bite <em>Tells a Story</em></h1>
+            <p>
+                Experience the perfect blend of traditional Indian spices and modern
+                culinary artistry. Handcrafted dishes, fresh local ingredients, and
+                an ambiance that turns every meal into a celebration.
+            </p>
+            <div class="hero-buttons">
+                <a href="reservation.html" class="btn btn-gold">Reserve Your Table</a>
+                <a href="menu.html" class="btn btn-white">Explore Our Menu</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat"><strong>18+</strong><span>Years of Taste</span></div>
+                <div class="stat"><strong>120+</strong><span>Signature Dishes</span></div>
+                <div class="stat"><strong>4.9</strong><span>Customer Rating</span></div>
+            </div>
+        </div>
+    </div>
+    <div class="hero-scroll"><span>Scroll</span><span class="line"></span></div>
+</section>
+
+<!-- ========== FEATURE STRIP ========== -->
+<section class="feature-strip">
+    <div class="container">
+        <div class="feature-grid">
+            <div class="feature-item">
+                <div class="feature-icon">🌿</div>
+                <div><h4>Farm Fresh Ingredients</h4><p>Hand-picked produce delivered daily</p></div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">👨‍🍳</div>
+                <div><h4>Expert Master Chefs</h4><p>20+ years of global culinary experience</p></div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">🚚</div>
+                <div><h4>Fast Home Delivery</h4><p>Fresh at your door within 30 minutes</p></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== ABOUT PREVIEW ========== -->
+<section class="section about">
+    <div class="container">
+        <div class="about-grid">
+            <div class="about-images">
+                <div class="about-img-main">
+                    <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=900&q=80" alt="Restaurant interior">
+                </div>
+                <div class="about-img-small">
+                    <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=600&q=80" alt="Chef plating">
+                </div>
+                <div class="exp-badge"><strong>18</strong><span>Years</span></div>
+            </div>
+
+            <div class="about-text">
+                <span class="eyebrow">Our Story</span>
+                <h2>A Passion For Food, <em>Perfected</em> Over Generations</h2>
+                <p>
+                    Founded in 2006, Spice Garden began as a small family kitchen with
+                    one simple belief — that great food brings people together. What
+                    started with twelve seats has now grown into one of the city's most
+                    loved dining destinations.
+                </p>
+                <ul class="about-list">
+                    <li>100% Fresh Ingredients</li>
+                    <li>Authentic Family Recipes</li>
+                    <li>Premium Dining Ambiance</li>
+                    <li>Award-Winning Chefs</li>
+                </ul>
+                <a href="about.html" class="btn btn-outline">Read Our Full Story →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== SPECIALTIES (4 featured) ========== -->
+<section class="section specialties">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow">Our Specialties</span>
+            <h2>Signature Dishes You'll Love</h2>
+            <p>A handpicked selection of our most loved creations, prepared fresh every day.</p>
+        </div>
+
+        <div class="dish-grid">
+            <article class="dish-card">
+                <div class="dish-thumb">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80" alt="Cheese Burger">
+                    <span class="dish-tag hot">Bestseller</span>
+                    <button class="dish-fav">♡</button>
+                </div>
+                <div class="dish-body">
+                    <div class="dish-rating">★★★★★ <span class="count">(248)</span></div>
+                    <h3>Smoked Cheese Burger</h3>
+                    <p>Double patty, aged cheddar, caramelised onions, smoky sauce.</p>
+                    <div class="dish-foot">
+                        <span class="dish-price">₹449 <small>₹599</small></span>
+                        <button class="dish-order">Order →</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="dish-card">
+                <div class="dish-thumb">
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=700&q=80" alt="Margherita Pizza">
+                    <span class="dish-tag">Chef's Pick</span>
+                    <button class="dish-fav">♡</button>
+                </div>
+                <div class="dish-body">
+                    <div class="dish-rating">★★★★★ <span class="count">(312)</span></div>
+                    <h3>Wood-Fired Margherita</h3>
+                    <p>San Marzano tomatoes, mozzarella and basil on fermented base.</p>
+                    <div class="dish-foot">
+                        <span class="dish-price">₹399 <small>₹499</small></span>
+                        <button class="dish-order">Order →</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="dish-card">
+                <div class="dish-thumb">
+                    <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=700&q=80" alt="Butter Chicken">
+                    <span class="dish-tag">Classic</span>
+                    <button class="dish-fav">♡</button>
+                </div>
+                <div class="dish-body">
+                    <div class="dish-rating">★★★★★ <span class="count">(421)</span></div>
+                    <h3>Royal Butter Chicken</h3>
+                    <p>Tandoori chicken in a creamy tomato-cashew gravy.</p>
+                    <div class="dish-foot">
+                        <span class="dish-price">₹549 <small>₹649</small></span>
+                        <button class="dish-order">Order →</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="dish-card">
+                <div class="dish-thumb">
+                    <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=700&q=80" alt="Lava Cake">
+                    <span class="dish-tag new">Sweet</span>
+                    <button class="dish-fav">♡</button>
+                </div>
+                <div class="dish-body">
+                    <div class="dish-rating">★★★★★ <span class="count">(276)</span></div>
+                    <h3>Molten Lava Cake</h3>
+                    <p>Warm Belgian chocolate cake with vanilla ice cream.</p>
+                    <div class="dish-foot">
+                        <span class="dish-price">₹279 <small>₹349</small></span>
+                        <button class="dish-order">Order →</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <div style="text-align:center; margin-top:48px;">
+            <a href="menu.html" class="btn btn-gold">View Full Menu →</a>
+        </div>
+    </div>
+</section>
+
+<!-- ========== CHEF QUOTE ========== -->
+<section class="chef-band">
+    <div class="container">
+        <div class="quote-mark">“</div>
+        <blockquote>
+            Cooking is not just about feeding people — it is about creating a memory
+            they carry home with every single bite.
+        </blockquote>
+        <img class="chef-avatar" src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?auto=format&fit=crop&w=300&q=80" alt="Chef">
+        <div class="chef-name">Chef Arjun Malhotra</div>
+        <div class="chef-role">Founder &amp; Head Chef</div>
+    </div>
+</section>
+
+<!-- ========== TESTIMONIALS ========== -->
+<section class="section testimonials">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow">Testimonials</span>
+            <h2>What Our Guests Say</h2>
+            <p>Over 12,000 happy customers and counting.</p>
+        </div>
+
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-stars">★★★★★</div>
+                <p>"The butter chicken here is genuinely the best I've had in the city. The ambiance is warm, staff is attentive."</p>
+                <div class="testimonial-user">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="Priya">
+                    <div><strong>Priya Sharma</strong><span>Regular Customer</span></div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-stars">★★★★★</div>
+                <p>"We booked the private hall for my daughter's birthday. Beautiful setup, incredible food."</p>
+                <div class="testimonial-user">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="Rahul">
+                    <div><strong>Rahul Verma</strong><span>Event Host</span></div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-stars">★★★★★</div>
+                <p>"As a vegetarian, I often struggle to find good options. The paneer tikka is absolutely out of this world."</p>
+                <div class="testimonial-user">
+                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=80" alt="Ananya">
+                    <div><strong>Ananya Iyer</strong><span>Food Blogger</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== NEWSLETTER ========== -->
+<section class="newsletter">
+    <div class="container">
+        <div>
+            <h3>Get Exclusive Offers</h3>
+            <p>Subscribe to receive seasonal menus, offers and event invites.</p>
+        </div>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+            <input type="email" placeholder="Enter your email address" required>
+            <button type="submit" class="btn btn-gold">Subscribe</button>
+        </form>
+    </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo">
+                    <span class="logo-mark">SG</span>
+                    <span class="logo-text"><strong>Spice Garden</strong><small>Fine Dining</small></span>
+                </div>
+                <p>Serving authentic flavours with a modern twist since 2006. Every dish is a celebration of fresh ingredients and heartfelt hospitality.</p>
+                <div class="footer-social">
+                    <a href="#">f</a><a href="#">◎</a><a href="#">✕</a><a href="#">▶</a>
+                </div>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="menu.html">Our Menu</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="reservation.html">Reservation</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Services</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Dine In</a></li>
+                    <li><a href="#">Home Delivery</a></li>
+                    <li><a href="#">Private Events</a></li>
+                    <li><a href="#">Catering</a></li>
+                    <li><a href="#">Gift Cards</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Get In Touch</h4>
+                <ul class="footer-contact">
+                    <li><span class="fi">📍</span><span><strong>Spice Garden</strong><br>24 MG Road, Connaught Place,<br>New Delhi – 110001</span></li>
+                    <li><span class="fi">☎</span><span><strong>+91 98765 43210</strong><br>+91 11 4567 8900</span></li>
+                    <li><span class="fi">✉</span><span>hello@spicegarden.com</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Spice Garden. All Rights Reserved.</p>
+            <div class="pay"><span>We Accept:</span><span>VISA</span><span>•</span><span>MASTERCARD</span><span>•</span><span>UPI</span></div>
+        </div>
+    </div>
+</footer>
+
+<a href="#top" class="back-top">↑</a>
+<script src="script.js"></script>
+</body>
+</html>

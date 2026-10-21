@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | Spice Garden</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<!-- Page transition detection (must be inline & early) -->
+<script>
+(function() {
+    if (sessionStorage.getItem('sg_page_transition') === '1') {
+        document.documentElement.classList.add('pre-transition');
+        // Fallback in case script.js fails to load
+        setTimeout(function() {
+            document.documentElement.classList.remove('pre-transition');
+        }, 3000);
+    }
+})();
+</script>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+    <div class="container">
+        <div class="topbar-left">
+            <span>📍 24 MG Road, Connaught Place, New Delhi</span>
+            <span class="dot">•</span>
+            <span>🕒 Open Daily: 11:00 AM – 11:30 PM</span>
+        </div>
+        <div class="topbar-social"><a href="#">f</a><a href="#">◎</a><a href="#">✕</a><a href="#">▶</a></div>
+    </div>
+</div>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="container header-inner">
+        <a href="index.html" class="logo">
+            <span class="logo-mark">SG</span>
+            <span class="logo-text"><strong>Spice Garden</strong><small>Fine Dining</small></span>
+        </a>
+        <nav class="nav" id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="about.html" class="active">About</a>
+            <a href="menu.html">Menu</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="reservation.html">Reservation</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+            <a href="tel:+919876543210" class="header-phone">
+                <span class="icon-circle">☎</span>
+                <span><small>Call Us Now</small>+91 98765 43210</span>
+            </a>
+            <a href="reservation.html" class="btn btn-gold">Book a Table</a>
+            <button class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></button>
+        </div>
+    </div>
+</header>
+
+<!-- PAGE BANNER -->
+<section class="page-banner">
+    <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a><span>/</span>About Us</div>
+        <h1>Our Story, <em>Our Passion</em></h1>
+        <p>Eighteen years of serving love on a plate — one recipe, one guest, one memory at a time.</p>
+    </div>
+</section>
+
+<!-- MAIN ABOUT -->
+<section class="section about">
+    <div class="container">
+        <div class="about-grid">
+            <div class="about-images">
+                <div class="about-img-main">
+                    <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=900&q=80" alt="Restaurant interior">
+                </div>
+                <div class="about-img-small">
+                    <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=600&q=80" alt="Chef plating">
+                </div>
+                <div class="exp-badge"><strong>18</strong><span>Years</span></div>
+            </div>
+
+            <div class="about-text">
+                <span class="eyebrow">Who We Are</span>
+                <h2>From a Humble Kitchen to <em>A Culinary Landmark</em></h2>
+                <p>
+                    Spice Garden was born in 2006 when Chef Arjun Malhotra decided to
+                    turn his grandmother's handwritten recipe book into a living
+                    experience. What started as a twelve-seat family restaurant has now
+                    grown into one of the city's most loved fine-dining destinations.
+                </p>
+                <p>
+                    We believe that great food is never rushed. Every sauce is slow-cooked.
+                    Every dough is hand-kneaded. Every spice is freshly ground. And every
+                    guest is treated like family.
+                </p>
+                <ul class="about-list">
+                    <li>100% Fresh Ingredients</li>
+                    <li>Authentic Family Recipes</li>
+                    <li>Premium Dining Ambiance</li>
+                    <li>Award-Winning Chefs</li>
+                    <li>Private Party Halls</li>
+                    <li>Vegan &amp; Gluten-Free Options</li>
+                </ul>
+                <div class="about-signature">
+                    <img src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?auto=format&fit=crop&w=200&q=80" alt="Chef">
+                    <div>
+                        <strong>Chef Arjun Malhotra</strong>
+                        <span>Founder &amp; Head Chef</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- STATS BAND -->
+<section class="stats-band">
+    <div class="container">
+        <div class="stats-grid">
+            <div class="stat-block"><strong>18+</strong><span>Years of Experience</span></div>
+            <div class="stat-block"><strong>120+</strong><span>Signature Dishes</span></div>
+            <div class="stat-block"><strong>12K+</strong><span>Happy Guests</span></div>
+            <div class="stat-block"><strong>35+</strong><span>Awards Won</span></div>
+        </div>
+    </div>
+</section>
+
+<!-- VALUES -->
+<section class="section values">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow">Our Values</span>
+            <h2>What Makes Us Different</h2>
+            <p>Three simple principles that guide everything we do in the kitchen and beyond.</p>
+        </div>
+
+        <div class="values-grid">
+            <div class="value-card">
+                <div class="value-icon">🌿</div>
+                <h4>Fresh &amp; Local</h4>
+                <p>We source 90% of our ingredients from local farms within 100 km. What we cook is what our farmers harvested yesterday.</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon">🎯</div>
+                <h4>Precision Cooking</h4>
+                <p>Every dish follows a meticulously tested recipe. Consistency is what separates good restaurants from great ones.</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon">❤️</div>
+                <h4>Heartfelt Hospitality</h4>
+                <p>We don't just serve food — we host guests. Every team member is trained to treat every meal like it's their own family dinner.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TEAM -->
+<section class="section team">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow">Meet The Team</span>
+            <h2>The Culinary Artists Behind Every Dish</h2>
+            <p>A team of passionate chefs and hospitality experts who make magic happen daily.</p>
+        </div>
+
+        <div class="team-grid">
+            <div class="team-card">
+                <div class="team-thumb">
+                    <img src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?auto=format&fit=crop&w=600&q=80" alt="Chef Arjun">
+                    <div class="team-social"><a href="#">f</a><a href="#">◎</a><a href="#">✕</a></div>
+                </div>
+                <div class="team-info"><h4>Chef Arjun Malhotra</h4><span>Founder &amp; Head Chef</span></div>
+            </div>
+
+            <div class="team-card">
+                <div class="team-thumb">
+                    <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=600&q=80" alt="Chef Maya">
+                    <div class="team-social"><a href="#">f</a><a href="#">◎</a><a href="#">✕</a></div>
+                </div>
+                <div class="team-info"><h4>Chef Maya Kapoor</h4><span>Pastry Chef</span></div>
+            </div>
+
+            <div class="team-card">
+                <div class="team-thumb">
+                    <img src="https://images.unsplash.com/photo-1607631568010-a87245c0daf8?auto=format&fit=crop&w=600&q=80" alt="Chef Daniel">
+                    <div class="team-social"><a href="#">f</a><a href="#">◎</a><a href="#">✕</a></div>
+                </div>
+                <div class="team-info"><h4>Chef Daniel Fernandes</h4><span>Sous Chef</span></div>
+            </div>
+
+            <div class="team-card">
+                <div class="team-thumb">
+                    <img src="https://images.unsplash.com/photo-1595257841889-eca2678454e2?auto=format&fit=crop&w=600&q=80" alt="Manager Sara">
+                    <div class="team-social"><a href="#">f</a><a href="#">◎</a><a href="#">✕</a></div>
+                </div>
+                <div class="team-info"><h4>Sara Khan</h4><span>Hospitality Manager</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+    <div class="container">
+        <div><h3>Get Exclusive Offers</h3><p>Subscribe to receive seasonal menus and event invites.</p></div>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+            <input type="email" placeholder="Enter your email address" required>
+            <button type="submit" class="btn btn-gold">Subscribe</button>
+        </form>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo"><span class="logo-mark">SG</span><span class="logo-text"><strong>Spice Garden</strong><small>Fine Dining</small></span></div>
+                <p>Serving authentic flavours with a modern twist since 2006.</p>
+                <div class="footer-social"><a href="#">f</a><a href="#">◎</a><a href="#">✕</a><a href="#">▶</a></div>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="menu.html">Our Menu</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="reservation.html">Reservation</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Services</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Dine In</a></li>
+                    <li><a href="#">Home Delivery</a></li>
+                    <li><a href="#">Private Events</a></li>
+                    <li><a href="#">Catering</a></li>
+                    <li><a href="#">Gift Cards</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Get In Touch</h4>
+                <ul class="footer-contact">
+                    <li><span class="fi">📍</span><span><strong>Spice Garden</strong><br>24 MG Road, Connaught Place,<br>New Delhi – 110001</span></li>
+                    <li><span class="fi">☎</span><span><strong>+91 98765 43210</strong><br>+91 11 4567 8900</span></li>
+                    <li><span class="fi">✉</span><span>hello@spicegarden.com</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Spice Garden. All Rights Reserved.</p>
+            <div class="pay"><span>We Accept:</span><span>VISA</span><span>•</span><span>MASTERCARD</span><span>•</span><span>UPI</span></div>
+        </div>
+    </div>
+</footer>
+
+<a href="#top" class="back-top">↑</a>
+<script src="script.js"></script>
+</body>
+</html>
